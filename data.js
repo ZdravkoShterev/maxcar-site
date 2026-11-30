@@ -28,34 +28,6 @@ window.CARS = [
   "n_photos": 17
  },
  {
-  "id": "21795882321605044",
-  "url": "https://maxcar.mobile.bg/obiava-21795882321605044-mercedes-benz-ml-350-d-v6-4matic-top-lizing-garantsiya",
-  "title": "Mercedes-Benz ML 350 D = V6 = 4MATIC = TOP = ЛИЗИНГ = ГАРАНЦИЯ",
-  "make": "Mercedes-Benz",
-  "model": "ML 350",
-  "sub": "D = V6 = 4MATIC = TOP = ЛИЗИНГ = ГАРАНЦИЯ",
-  "year": 2013,
-  "km": 222000,
-  "price": 14000,
-  "fuel": "Дизелов",
-  "hp": "258 к.с.",
-  "gear": "Автоматична",
-  "body": "Джип",
-  "color": "Тъмно сив",
-  "cc": "2998 см3",
-  "euro": "Евро 5",
-  "fullmax": false,
-  "photos": [
-   "assets/cars/21795882321605044/01.webp",
-   "assets/cars/21795882321605044/02.webp",
-   "assets/cars/21795882321605044/03.webp",
-   "assets/cars/21795882321605044/04.webp",
-   "assets/cars/21795882321605044/05.webp",
-   "assets/cars/21795882321605044/06.webp"
-  ],
-  "n_photos": 17
- },
- {
   "id": "11795878594505403",
   "url": "https://maxcar.mobile.bg/obiava-11795878594505403-audi-a8-l-3-0tfsi-quattro-87k-km-lizing-garantsiya",
   "title": "Audi A8 L = 3.0TFSI = QUATTRO = 87K KM = ЛИЗИНГ = ГАРАНЦИЯ",
